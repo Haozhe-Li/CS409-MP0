@@ -1,1 +1,19 @@
 /* Your CSS here. */
+img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    color: teal;
+}
